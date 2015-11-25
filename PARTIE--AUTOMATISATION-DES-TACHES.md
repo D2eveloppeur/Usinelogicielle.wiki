@@ -90,7 +90,7 @@ exemple  pour utiliser  hibernate  dans votre un projet, on  aura simplement à 
 dépendance à la section dependencies de votre pom.xml  :
 
 
-
+/home/abdel/Desktop/mevecycle.png
 
 
 
