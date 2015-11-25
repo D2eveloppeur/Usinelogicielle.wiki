@@ -13,7 +13,8 @@ Cette approche nous permettra de réduire le temps necessaire pour ecrire et mai
 Configuration:  Maven améliore la configuration des  projets en nous fournissant  des   archétypes  déjà  près à l'emploi .Un archétype est un modèle de projet Maven. Le plugin Maven archetype les utilise pour créer de nouveaux projets ayant une  structure déjà près à l'emploie  .
 Gestion de dépendance : Maven  permet de gérer la   des projets dépendants de la  notre  et les appelle en cas de nécessité pour l'excution des taches.Permet    ainsi de compiler  les projets dépendants     
 Repository   centrale  : Maven  peut  utiliser  des  dépendances locales dans   des fichiers   systèmes ou sur Maven  Centrale   qui sont  les   dépendences  de  l'entreprise sur internet ou  des    resssources  puliques   
-Extensibilité (Plug ins ) :  Maven se  sert des  plug-ins pour offrir  plus de  fonctionalités voir  etre plus extensible pour  tout  type de  projet. Un  plug-ins est un  ensemble d'outils nous permmettant  d'éxécuter des  taches 
+Extensibilité (Plug ins ) :  Maven se  sert des  plug-ins pour offrir  plus de  fonctionalités voir  etre plus extensible pour  tout  type de  projet. Un  plug-ins est un  ensemble d'outils nous permmettant  d'éxécuter des  taches. 
+
 **## III-Prise  en main  de  Maven**
 A)Installation   console 
 Pour  utiliser  Maven met  à disopition de  ses  utilisateurs un ensemble de commande    pour l'interface   ,maven offre un  ensemble de  commande  pour  les gestion  des  projets   java .
