@@ -1,6 +1,8 @@
 
 
-                        **#  PRESENTATION  DE MAVEN**
+                      
+                                     
+                                    **# PRESENTATION  DE MAVEN**
                               
 
 ## **I-INTRODUCTION ** 
@@ -16,6 +18,7 @@ Repository   centrale  : Maven  peut  utiliser  des  dépendances locales dans  
 Extensibilité (Plug ins ) :  Maven se  sert des  plug-ins pour offrir  plus de  fonctionalités voir  etre plus extensible pour  tout  type de  projet. Un  plug-ins est un  ensemble d'outils nous permmettant  d'éxécuter des  taches. 
 
 **## III-Prise  en main  de  Maven**
+
 A)Installation   console 
 Pour  utiliser  Maven met  à disopition de  ses  utilisateurs un ensemble de commande    pour l'interface   ,maven offre un  ensemble de  commande  pour  les gestion  des  projets   java .
 1. Telechargement et installation de  maven
