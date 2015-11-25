@@ -1,13 +1,14 @@
 
 
 
-PRESENTATION  DE   MAVEN
+                                   # **  PRESENTATION  DE   MAVEN**
 
-I-INTRODUCTION  
+## **I-INTRODUCTION ** 
 Dans le processus de developpment d'un projet en java il est parfois necessaire d'automatiser les taches de compilation et de la gestion des biliotèques compatiblent avec notre evironnement de developpement .
 Maven est un outil open-source d'automatisation des taches de compilation destinés au projet java, fait pour supprimer le taches diffficles du processus de build. Maven utilise une approche déclarative, où la description du projet nous est fournie. En comparison avec Ant ,ant utilise une approche taches appelés des tragets chauqe tache est spécifique pour un processus de compilation . 
 Cette approche nous permettra de réduire le temps necessaire pour ecrire et maintenir les scripts de build . 
 
+## **II-Les mots clés de Maven**
 
 Configuration:  Maven améliore la configuration des  projets en nous fournissant  des   archétypes  déjà  près à l'emploi .Un archétype est un modèle de projet Maven. Le plugin Maven archetype les utilise pour créer de nouveaux projets ayant une  structure déjà près à l'emploie  .
 Gestion de dépendance : Maven  permet de gérer la   des projets dépendants de la  notre  et les appelle en cas de nécessité pour l'excution des taches.Permet    ainsi de compiler  les projets dépendants     
