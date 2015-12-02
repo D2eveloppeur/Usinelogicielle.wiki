@@ -7,3 +7,6 @@ La gestion de versions en anglais ‘version control’ ou ‘revision control�
 ## Un système de gestion de version
 
 Un système de gestion de version (VCS en anglais pour Version Control System) permet de stocker un ensemble de fichiers en conservant la chronologie de toutes les modifications qui ont été effectuées dessus. Il permet notamment de ramener le projet complet à un état précédent, de visualiser les changements au cours du temps, de voir qui a modifié quelque chose qui pourrait causer un problème , et plus encore. En Utilisant un VCS ,on peut facilement revenir à un état stable.
+
+
+* [Retour Home](https://github.com/D2eveloppeur/Usinelogicielle/wiki)
