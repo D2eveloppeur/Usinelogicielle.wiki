@@ -1,4 +1,4 @@
-# les systèmes de la gestion de version
+# les systèmes de gestion de version locaux
 
 La méthode courante pour la gestion de version est généralement de recopier les fichiers dans un autre répertoire. Cette méthode est la plus courante parce que c'est la plus simple, mais c'est aussi la moins fiable. Il est facile d'oublier le répertoire dans lequel vous êtes et d'écrire accidentellement dans le mauvais fichier ou d'écraser des fichiers que vous vouliez conserver. Pour traiter ce problème, les programmeurs ont développé il y a longtemps des VCS locaux qui utilisaient une base de données simple pour conserver les modifications d'un fichier.
 
