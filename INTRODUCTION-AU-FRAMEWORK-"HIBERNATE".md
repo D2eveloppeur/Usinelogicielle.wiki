@@ -18,3 +18,5 @@ Sans l'utilisation d'un outil comme hibernate le développeur peut hésiter à c
 
 Un type d’applications ne bénéficie pas de l’utilisation d’un outil ORM comme hibernate : celles qui modifient un grand nombre de lignes pour chaque update ou qui ne comportent essentiellement que des requêtes select de type « group by » .
 En effet, en ce cas la manipulation d’un grand nombre d’objets nuit aux performances, par exemple les applications OLAP (online analytical processing), le data mining.
+
+* [Retour Home](https://github.com/D2eveloppeur/Usinelogicielle/wiki)
