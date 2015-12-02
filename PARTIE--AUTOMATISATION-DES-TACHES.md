@@ -2,7 +2,7 @@
 
                       
                                      
-                                   **PRESENTATION  DE "MAVEN"**
+                                  **** PRESENTATION  DE "MAVEN"****
                               
 
 #INTRODUCTION  
@@ -23,7 +23,7 @@ Un plug-ins est un ensemble d'outils nous permettant d'exécuter des  taches.
 
 A)Installation console 
 Pour utiliser Maven met à disposition de ses utilisateurs un ensemble de commande pour l'interface, maven offre un ensemble de commande pour les gestions des projets java.
-1-Téléchargement et installation de Maven
+**1-Téléchargement et installation de Maven**
 2-Windows 
 pour installer Maven manuellement il faut tout d'abord télécharger Maven sur l'adresse sur le site de Maven.
 Puis l'extraire et créer un répertoire "M2_HOME" qui pointe vers le dossier de Maven puis ajouter "M2_HOME/bin"  dans les variables  d'environnement.
