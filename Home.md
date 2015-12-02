@@ -8,3 +8,7 @@ Ce wiki concerne le groupe N2:
 **Abdellah BENAAMOUCH**
 
 Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de version et les différents outils qui seront utilisés pour développer l'application ainsi que sa réalisation.
+
+#Planning : 
+
+1) (https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)
