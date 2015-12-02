@@ -18,7 +18,7 @@ Un plug-ins est un ensemble d'outils nous permettant d'exécuter des  taches.
 
 #Prise en main de Maven
 
-A)Installation console 
+###A)Installation console 
 
 Pour utiliser Maven met à disposition de ses utilisateurs un ensemble de commande pour l'interface, maven offre un ensemble de commande pour les gestions des projets java.
 
@@ -35,7 +35,7 @@ $sudo apt-get install Maven
 **4-vérification de l'installation**
 Pour vérifier sous windows ou Linux que Maven est bien installé on tape  la commande "$maven  -version" qui  affiche la version de Maven installée et donne dans notre  cas 
 
-B)Installation sous IDE Eclipe (voir partie exemple projet Maven)
+###B)Installation sous IDE Eclipe (voir partie exemple projet Maven)
 
 #Cycle de vie Maven2 
 
