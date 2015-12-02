@@ -1,4 +1,4 @@
-Bienvenue dans le wiki de l'Usine de Logicielle. C'est un projet proposé par Monsieur Stephane LOPES et réaliser par deux groupes des étudiants du master 2 DataScale, chaque groupe est construit de trois étudiants.
+Bienvenue dans le wiki de l'Usine de Logicielle. C'est un projet proposé par Monsieur Stephane LOPES et réaliser par deux groupes des étudiants du master 2 DataScale, chaque groupe est constitué de trois étudiants.
 Ce wiki concerne le groupe N2:
 
 **Iman MTIR**
