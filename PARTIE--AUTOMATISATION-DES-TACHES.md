@@ -2,10 +2,10 @@
 
                       
                                      
-                                    **PRESENTATION  DE MAVEN**
+                                   #PRESENTATION  DE "MAVEN"
                               
 
-## **I-INTRODUCTION ** 
+##INTRODUCTION ** 
 Dans le processus de developpment d'un projet en java il est parfois necessaire d'automatiser les taches de compilation et de la gestion des biliotèques compatiblent avec notre evironnement de developpement .
 Maven est un outil open-source d'automatisation des taches de compilation destinés au projet java, fait pour supprimer le taches diffficles du processus de build. Maven utilise une approche déclarative, où la description du projet nous est fournie. En comparison avec Ant ,ant utilise une approche taches appelés des tragets chauqe tache est spécifique pour un processus de compilation . 
 Cette approche nous permettra de réduire le temps necessaire pour ecrire et maintenir les scripts de build . 
