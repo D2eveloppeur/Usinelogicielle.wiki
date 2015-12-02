@@ -21,3 +21,5 @@ C'est à ce moment que les systèmes de gestion de version distribués entrent e
 De plus, un grand nombre de ces systèmes gère particulièrement bien le fait d'avoir plusieurs dépôts avec lesquels travailler, vous permettant de collaborer avec différents groupes de personnes de manières différentes simultanément dans le même projet. Cela permet la mise en place de différentes chaînes de traitement qui ne sont pas réalisables avec les systèmes centralisés, tels que les modèles hiérarchiques.
 
 Exemple : Git, Mercurial, Bazaar ou Darcs
+
+* [Retour Home](https://github.com/D2eveloppeur/Usinelogicielle/wiki)
