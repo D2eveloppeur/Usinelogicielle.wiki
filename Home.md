@@ -11,12 +11,12 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 #Planning : 
 
-**[1) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)
+**[1) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)**
 
-**[2) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)
+**[2) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
-**[3) GIT]()
+**[3) GIT]()**
 
-**[4) INTRODUCTION AU FRAMEWORK "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)
+**[4) INTRODUCTION AU FRAMEWORK "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)**
 
-**[5) PRESENTATION DE "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")
+**[5) PRESENTATION DE "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")**
