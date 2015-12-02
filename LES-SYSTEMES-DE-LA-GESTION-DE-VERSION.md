@@ -14,7 +14,7 @@ Cependant ce système a aussi de nombreux des inconvénients. Le plus visible es
 
 Exemple : CVS, Subversion, et Perforce
 
-les systèmes de gestion de version distribués
+# les systèmes de gestion de version distribués
 
 C'est à ce moment que les systèmes de gestion de version distribués entrent en jeu (DVCS en anglais ‘ Distributed Version Control Systems’). Dans un DVCS, les clients dupliquent complètement le dépôt. Ainsi, si le serveur disparaît et si les systèmes collaboraient via ce serveur, n'importe quel dépôt d'un des clients peut être copié sur le serveur pour le restaurer. Chaque extraction devient une sauvegarde complète de toutes les données.
 
