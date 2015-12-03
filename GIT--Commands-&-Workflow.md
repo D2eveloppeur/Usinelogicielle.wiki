@@ -80,11 +80,8 @@ modifications. La solution est donc d'avoir tant que possible un unique commit p
 •	Soit de faire des merges avec fusion de tous les commits en un seul.
 
 ****### -	Avoir le détail de chaque fonctionnalité :****
-               Pour pouvoir débugger plus facilement mais aussi simplement relire et comprendre 
-               les modifications, il est intéressant de garder présentes les étapes de développement.
-               Dans ce cas la bonne pratique, avant de réaliser la fusion, est de nettoyer l'historique  
-               de la branche. Le but est d'améliorer les messages, fusionner certains commits entre 
-               eux voir même les réordonner ou les supprimer.
+
+Pour pouvoir débugger plus facilement mais aussi simplement relire et comprendre les modifications, il est intéressant de garder présentes les étapes de développement. Dans ce cas la bonne pratique, avant de réaliser la fusion, est de nettoyer l'historique de la branche. Le but est d'améliorer les messages, fusionner certains commits entre eux voir même les réordonner ou les supprimer.
 
 Voici les différents Workflow existants :
 
@@ -113,7 +110,7 @@ http://www.nicoespeon.com/fr/2013/08/quel-git-workflow-pour-mon-projet/#le_gitfl
 Ce dernier workflow peut être utilisé en partant d’un des deux précédents workflows : les branches de fonctionnalités sont simplement remplacées par des dépôts privés clonés par les développeurs. Le but est uniquement de restreindre les droits des contributeurs au projet (lecture seule sur le dépôt central) qui est administré par un mainteneur.
 Dans ce modèle, les fonctionnalités sont signalées par des merge-requests sur une interface où le responsable de maintenance (mainteneur) peut faire une revue de code.
 
-En guise de conclusion :
+# En guise de conclusion :
 
 • Choisir un workflow n’est pas chose évidente : tout dépend de la manière dont vous devez livrer votre projet ainsi que du niveau de confiance que vous avez en vos contributeurs.
 • Les workflows centralisés ou de branches par fonctionnalités sont bien adaptés au travail d’une équipe de développement à taille humaine. Les workflows type Gitflow ou par clonage (forking) sont adaptés au travail contraint par la livraison de versions stables, ou dans un contexte où des développeurs qui ne se connaissent pas doivent pouvoir coopérer.
