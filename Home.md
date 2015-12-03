@@ -13,7 +13,7 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 **[1) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)**
 
-**[2) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
+**[2) LES SYSTEMES DE LA GESTION DE VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
 **[3) GIT]()**
 
