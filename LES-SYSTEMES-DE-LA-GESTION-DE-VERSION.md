@@ -22,4 +22,10 @@ De plus, un grand nombre de ces systèmes gère particulièrement bien le fait d
 
 Exemple : Git, Mercurial, Bazaar ou Darcs
 
+Voici une liste comparative intéressante des différents système de gestion de version :
+
+* [le lien](http://www.smashingmagazine.com/2008/09/the-top-7-open-source-version-control-systems/)
+
+Nous allons nous concentrer dans cette partie sur le logiciel Git :
+
 * [Retour Home](https://github.com/D2eveloppeur/Usinelogicielle/wiki)
