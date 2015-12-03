@@ -8,6 +8,7 @@ Il existe deux types principaux de logiciels de gestion de versions :
 
 Voici une liste comparative intéressante des différents logiciels de gestion de version :
 http://www.smashingmagazine.com/2008/09/the-top-7-open-source-version-control-systems/
+
 Nous allons  nous concentrer dans cette partie sur le logiciel Git :
 
 **# GIT**
