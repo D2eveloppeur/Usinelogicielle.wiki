@@ -15,7 +15,7 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 **[2) LES SYSTEMES DE LA GESTION DE VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
-**[3) GIT](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GIT)**
+**[3) GIT](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GIT-:-Commands-&-Workflow)**
 
 **[4) INTRODUCTION AU FRAMEWORK "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)**
 
