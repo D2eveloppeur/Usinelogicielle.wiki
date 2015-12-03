@@ -2,9 +2,9 @@
 
 Il existe deux types principaux de logiciels de gestion de versions :
 
-• ### Les logiciels centralisés : un serveur conserve les anciennes versions des fichiers et les développeurs s’y connectent pour prendre connaissance des fichiers qui ont été modifiés par d’autres personnes et pour y envoyer leurs modifications (par exemple : CVS, SVN..).
+• Les logiciels centralisés : un serveur conserve les anciennes versions des fichiers et les développeurs s’y connectent pour prendre connaissance des fichiers qui ont été modifiés par d’autres personnes et pour y envoyer leurs modifications (par exemple : CVS, SVN..).
 
-• ### Les logiciels distribués : il n’y a pas de serveur, chacun possède l’historique de l’évolution de chacun des fichiers. Les développeurs se transmettent directement entre eux les modifications, à la façon du peer-to-peer. (par exemple : Bazaar, Git..).
+• Les logiciels distribués : il n’y a pas de serveur, chacun possède l’historique de l’évolution de chacun des fichiers. Les développeurs se transmettent directement entre eux les modifications, à la façon du peer-to-peer. (par exemple : Bazaar, Git..).
 
 Voici une liste comparative intéressante des différents logiciels de gestion de version :
 http://www.smashingmagazine.com/2008/09/the-top-7-open-source-version-control-systems/
@@ -115,6 +115,7 @@ Dans ce modèle, les fonctionnalités sont signalées par des merge-requests sur
 # En guise de conclusion :
 
 • Choisir un workflow n’est pas chose évidente : tout dépend de la manière dont vous devez livrer votre projet ainsi que du niveau de confiance que vous avez en vos contributeurs.
+
 • Les workflows centralisés ou de branches par fonctionnalités sont bien adaptés au travail d’une équipe de développement à taille humaine. Les workflows type Gitflow ou par clonage (forking) sont adaptés au travail contraint par la livraison de versions stables, ou dans un contexte où des développeurs qui ne se connaissent pas doivent pouvoir coopérer.
 
 
