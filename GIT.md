@@ -7,6 +7,7 @@ d’expérience et travaillant de préférence sous Linux.
 
 
 #Commandes Git : 
+
 **GIT INIT** : créer un nouveau dépôt (repository)
 
 **GIT CLONE** : créez une copie de votre dépôt local ou distant
@@ -41,6 +42,7 @@ d’expérience et travaillant de préférence sous Linux.
 changeant la base de travail. Permet donc de réécrire votre historique de commits pour
 éviter que des commits indésirables apparaissent dans l’historique (correction d’une
 faute par exemple).
+
 
 
 
