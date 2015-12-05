@@ -5,7 +5,7 @@ Ce wiki concerne le groupe N2:
 
 **Abdelaziz DIAW**
 
-**Abdellah BENAAMOUCH**
+**Abdellah BENAAMMOUCH**
 
 Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de version et les différents outils qui seront utilisés pour développer l'application ainsi que sa réalisation.
 
