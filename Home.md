@@ -9,7 +9,7 @@ Ce wiki concerne le groupe N2:
 
 Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de version et les différents outils qui seront utilisés pour développer l'application ainsi que sa réalisation.
 
-#Planning : 
+#Plan : 
 
 **[1) PRESENTATION-DE-LA-GESTION-DE-VERSION](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)**
 
