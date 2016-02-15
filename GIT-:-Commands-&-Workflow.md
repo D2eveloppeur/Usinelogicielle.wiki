@@ -11,7 +11,7 @@ http://www.smashingmagazine.com/2008/09/the-top-7-open-source-version-control-sy
 
 Nous allons  nous concentrer dans cette partie sur le logiciel Git :
 
-**# GIT**
+#** GIT**
 
 Une petite description des points importants de Git :
 - Git est très rapide ;
@@ -20,7 +20,7 @@ Une petite description des points importants de Git :
 
 
 
-**## 1	Commandes Git :**
+## **1	Commandes Git :**
 
 
 GIT INIT : créer un nouveau dépôt (repository)
