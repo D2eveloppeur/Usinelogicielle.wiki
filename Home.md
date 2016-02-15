@@ -20,3 +20,7 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 **[4) INTRODUCTION AU FRAMEWORK "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)**
 
 **[5) PRESENTATION DE "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")**
+
+**[6) ](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GUIDE-D'UTILISATION)**
+
+**[7) ](https://github.com/D2eveloppeur/Usinelogicielle/wiki/AJOUTER-UNE-BASE--DE-DONNEES-SUR-CODENVY)**
