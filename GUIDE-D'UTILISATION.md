@@ -1,0 +1,26 @@
+# Introduction : 
+
+Codenvy permet la sauvegarde d'un environnement de travail sur le Cloud, ce qui rend ce dernier accessible depuis n'importe quelle plateforme disposant d'un navigateur Web : PC, Mac, Chromebook, tablette, smartphone, etc.
+
+# Fonctionnalités : 
+
+Les principales features de Codenvy ont pour but de fournir un conteneur basé sur des dockers afin d'affranchir le développeur des contraintes que représentent la mise en place et la maintenance d'un serveur d'application. Codenvy propose des environnements de runtime prédéfinis pour plus de trente langages de programmation dont Java, JavaScript, PHP, Python, Ruby, C++ ou Go.
+
+Le développeur a donc accès à :
+
+- un IDE similaire à celui de bureau, c'est-à-dire comprenant de nombreux raccourcis, une coloration syntaxique, l'autocomplétion, du code folding, un système de quickfix, etc. 
+-un outil de versionnage de code (Git).
+-des environnements de runtime.
+-des outils de débogage.
+
+Il est aussi possible de partager la configuration de son environnement de développement via l'envoi d'un lien vers une Factory, sorte de workspace temporaire. Chaque utilisateur garde alors une version de son projet, isolée des autres. Il est possible de rajouter des droits d'accès, des restrictions d'actions, un guide d'utilisateur concernant le build et les processus, des environnements de runtime par défaut ou la RAM recommandée pour le projet (intéressant dans le cas d'un compte non payant).
+
+# Démonstration :
+
+La première étape consiste en la création d'un compte sur Codenvy. Lors de la première authentification, un tutoriel clair explique le fonctionnement. À travers une application Web JEE,  
+. On retrouve dès lors globalement les mêmes principes qu'Eclipse ou IntelliJ IDEA.
+
+Voici le projet proposé en tutoriel :
+
+
+
