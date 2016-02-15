@@ -11,7 +11,7 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 #Plan : 
 
-**[1) Présentation de la gestion de version](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION-DE-LA-GESTION-DE-VERSION)**
+**[1) Présentation de la gestion de version](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
 **[2) Les différents systèmes de la gestion de version](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
