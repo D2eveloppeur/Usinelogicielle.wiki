@@ -1,4 +1,4 @@
-# **Logiciel de gestion de Version :**
+# Logiciel de gestion de Version :
 
 Il existe deux types principaux de logiciels de gestion de versions :
 
@@ -11,7 +11,7 @@ http://www.smashingmagazine.com/2008/09/the-top-7-open-source-version-control-sy
 
 Nous allons  nous concentrer dans cette partie sur le logiciel Git :
 
-#** GIT**
+##  GIT
 
 Une petite description des points importants de Git :
 - Git est très rapide ;
@@ -20,7 +20,7 @@ Une petite description des points importants de Git :
 
 
 
-## **1	Commandes Git :**
+## Commandes Git :
 
 
 GIT INIT : créer un nouveau dépôt (repository)
@@ -62,19 +62,19 @@ changeant la base de travail. Permet donc de réécrire votre historique de comm
 faute par exemple).
 
 
-**## 2	Git Workflow :**
+## Git Workflow :
 
 Un workflow c'est surtout la définition de comment on va travailler en collaboration avec notre outil de gestion de sources et avec les autres personnes. Quelles sont donc les règles, mais surtout dans quel but. 
 Les objectifs pour mettre en œuvre un workflow sont :
 
-**### -	Avoir un historique lisible :**
+### -Avoir un historique lisible :
 
 L'objectif est vraiment de pouvoir naviguer facilement dans l'historique, essentiellement pour y rechercher la cause d'un mauvais comportement qui n'aurait pas été mis en évidence par les tests automatisés.
 La première solution à mettre en place c'est de limiter au maximum les commits “sans valeur”. La solution c’est d'interdir les pull/merge de synchronisation.
 La deuxième chose c'est d'éviter au maximum les croisements de branches. La solution passe  par l'utilisation systématique de rebase avant d'intégrer les changements.
 But : Ceci doit permettre de ne pas avoir de commits inutiles et donc de pouvoir lire facilement l’historique.
 
-**### - Pouvoir désactiver une fonctionnalité causant un problème :**
+### - Pouvoir désactiver une fonctionnalité causant un problème :
 
 Il faut alors pouvoir visualiser très rapidement la fonctionnalité et l'ensemble de ses  
 modifications. La solution est donc d'avoir tant que possible un unique commit pour chaque intégration de fonctionnalité. Si cela est fait, on peut annuler facilement par la réalisation d'un commit inversé. Vous pouvez utiliser directement la commande git revert pour le faire.
@@ -82,24 +82,24 @@ modifications. La solution est donc d'avoir tant que possible un unique commit p
 •	Soit de faire des merges systématiquement
 •	Soit de faire des merges avec fusion de tous les commits en un seul.
 
-****### -	Avoir le détail de chaque fonctionnalité :****
+### -Avoir le détail de chaque fonctionnalité :
 
 Pour pouvoir débugger plus facilement mais aussi simplement relire et comprendre les modifications, il est intéressant de garder présentes les étapes de développement. Dans ce cas la bonne pratique, avant de réaliser la fusion, est de nettoyer l'historique de la branche. Le but est d'améliorer les messages, fusionner certains commits entre eux voir même les réordonner ou les supprimer.
 
 Voici les différents Workflow existants :
 
-**2.1	## Le workflow centralisé**
+2.1## Le workflow centralisé
 
 Il s’agit de la manière la plus basique d’utiliser Git, utilisée en découvrant l’outil. Son fonctionnement est simple, résistant aux problèmes, il se répare vite mais laisse entre contrepartie un Master potentiellement instable.
 
 
-**2.2	## Les branches par fonctionnalités**
+2.2## Les branches par fonctionnalités
 
 Ce workflow est très proche du workflow centralisé, mais il introduit une notion importante : le Master doit rester stable en toute circonstance. Le développement s’effectue dans des branches qui sont créées au début de chaque nouvelle fonctionnalité. Le merge d’une fonctionnalité dans le Master n’a lieu que lorsqu’elle est finalisée et qu’elle a été testée.
 Ce workflow offre donc la possibilité de se passer des modifications entre développeurs sans les déployer en production, ou de travailler à plusieurs en parallèle sans être parasité par des évolutions inachevées.
 
 
-**2.3	## Gitflow**
+2.3## Gitflow
 
 
 Ce workflow rajoute au précédent un dédoublement du Master en Master (est la branche où tout est stable) /Develop (est la branche sur laquelle s’effectue le développement proprement dit) ce sont les branches principales pour ce workflow, et puis il y en a d’autres branches secondaires comme  feature (part de develop et se merge dans develop) et release (part de develop et se merge dans master et develop) et ceci selon la complexité souhaitée.
@@ -108,7 +108,7 @@ Ce workflow induit la notion de version sur le Master : des fonctionnalités son
 Pour plus d’informations veuillez consulter le lien suivant : 
 http://www.nicoespeon.com/fr/2013/08/quel-git-workflow-pour-mon-projet/#le_gitflow
 
-**2.4	## Le workflow par clonage**
+2.4## Le workflow par clonage
 
 Ce dernier workflow peut être utilisé en partant d’un des deux précédents workflows : les branches de fonctionnalités sont simplement remplacées par des dépôts privés clonés par les développeurs. Le but est uniquement de restreindre les droits des contributeurs au projet (lecture seule sur le dépôt central) qui est administré par un mainteneur.
 Dans ce modèle, les fonctionnalités sont signalées par des merge-requests sur une interface où le responsable de maintenance (mainteneur) peut faire une revue de code.
