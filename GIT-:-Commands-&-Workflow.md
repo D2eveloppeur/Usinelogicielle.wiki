@@ -88,18 +88,18 @@ Pour pouvoir débugger plus facilement mais aussi simplement relire et comprendr
 
 Voici les différents Workflow existants :
 
-2.1## Le workflow centralisé
+##2.1 Le workflow centralisé
 
 Il s’agit de la manière la plus basique d’utiliser Git, utilisée en découvrant l’outil. Son fonctionnement est simple, résistant aux problèmes, il se répare vite mais laisse entre contrepartie un Master potentiellement instable.
 
 
-2.2## Les branches par fonctionnalités
+##2.2 Les branches par fonctionnalités
 
 Ce workflow est très proche du workflow centralisé, mais il introduit une notion importante : le Master doit rester stable en toute circonstance. Le développement s’effectue dans des branches qui sont créées au début de chaque nouvelle fonctionnalité. Le merge d’une fonctionnalité dans le Master n’a lieu que lorsqu’elle est finalisée et qu’elle a été testée.
 Ce workflow offre donc la possibilité de se passer des modifications entre développeurs sans les déployer en production, ou de travailler à plusieurs en parallèle sans être parasité par des évolutions inachevées.
 
 
-2.3## Gitflow
+##2.3 Gitflow
 
 
 Ce workflow rajoute au précédent un dédoublement du Master en Master (est la branche où tout est stable) /Develop (est la branche sur laquelle s’effectue le développement proprement dit) ce sont les branches principales pour ce workflow, et puis il y en a d’autres branches secondaires comme  feature (part de develop et se merge dans develop) et release (part de develop et se merge dans master et develop) et ceci selon la complexité souhaitée.
