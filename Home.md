@@ -13,12 +13,12 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 **[1) Les systèmes de la gestion de version](https://github.com/D2eveloppeur/Usinelogicielle/wiki/LES-SYSTEMES-DE-LA-GESTION-DE-VERSION)**
 
-**[3) GIT : Commands et Workflow](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GIT-:-Commands-&-Workflow)**
+**[2) GIT : Commands et Workflow](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GIT-:-Commands-&-Workflow)**
 
-**[4) Introduction au framwork "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)**
+**[3) Introduction au framwork "HIBERNATE"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/INTRODUCTION-AU-FRAMEWORK-%22HIBERNATE%22)**
 
-**[5) Présentation de "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")**
+**[4) Présentation de "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")**
 
-**[6) Réalisation](https://github.com/D2eveloppeur/Usinelogicielle/wiki/R%C3%A9alisation)**
+**[5) Réalisation](https://github.com/D2eveloppeur/Usinelogicielle/wiki/R%C3%A9alisation)**
 
-**[7) Ajouter une base de données sur "CODENVY"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/AJOUTER-UNE-BASE--DE-DONNEES-SUR-CODENVY)**
+**[6) Ajouter une base de données sur "CODENVY"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/AJOUTER-UNE-BASE--DE-DONNEES-SUR-CODENVY)**
