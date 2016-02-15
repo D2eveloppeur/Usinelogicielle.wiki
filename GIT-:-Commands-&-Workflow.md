@@ -88,18 +88,18 @@ Pour pouvoir débugger plus facilement mais aussi simplement relire et comprendr
 
 Voici les différents Workflow existants :
 
-# Le workflow centralisé
+#### Le workflow centralisé
 
 Il s’agit de la manière la plus basique d’utiliser Git, utilisée en découvrant l’outil. Son fonctionnement est simple, résistant aux problèmes, il se répare vite mais laisse entre contrepartie un Master potentiellement instable.
 
 
-# Les branches par fonctionnalités
+#### Les branches par fonctionnalités
 
 Ce workflow est très proche du workflow centralisé, mais il introduit une notion importante : le Master doit rester stable en toute circonstance. Le développement s’effectue dans des branches qui sont créées au début de chaque nouvelle fonctionnalité. Le merge d’une fonctionnalité dans le Master n’a lieu que lorsqu’elle est finalisée et qu’elle a été testée.
 Ce workflow offre donc la possibilité de se passer des modifications entre développeurs sans les déployer en production, ou de travailler à plusieurs en parallèle sans être parasité par des évolutions inachevées.
 
 
-#Gitflow
+####Gitflow
 
 
 Ce workflow rajoute au précédent un dédoublement du Master en Master (est la branche où tout est stable) /Develop (est la branche sur laquelle s’effectue le développement proprement dit) ce sont les branches principales pour ce workflow, et puis il y en a d’autres branches secondaires comme  feature (part de develop et se merge dans develop) et release (part de develop et se merge dans master et develop) et ceci selon la complexité souhaitée.
@@ -108,12 +108,12 @@ Ce workflow induit la notion de version sur le Master : des fonctionnalités son
 Pour plus d’informations veuillez consulter le lien suivant : 
 http://www.nicoespeon.com/fr/2013/08/quel-git-workflow-pour-mon-projet/#le_gitflow
 
-# Le workflow par clonage
+#### Le workflow par clonage
 
 Ce dernier workflow peut être utilisé en partant d’un des deux précédents workflows : les branches de fonctionnalités sont simplement remplacées par des dépôts privés clonés par les développeurs. Le but est uniquement de restreindre les droits des contributeurs au projet (lecture seule sur le dépôt central) qui est administré par un mainteneur.
 Dans ce modèle, les fonctionnalités sont signalées par des merge-requests sur une interface où le responsable de maintenance (mainteneur) peut faire une revue de code.
 
-## En guise de conclusion :
+# En guise de conclusion :
 
 • Choisir un workflow n’est pas une chose évidente : tout dépend de la manière dont vous devez livrer votre projet ainsi que du niveau de confiance que vous avez en vos contributeurs.
 
