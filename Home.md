@@ -19,6 +19,6 @@ Dans ce wiki nous allons vous expliquer le fonctionnement de la gestion de versi
 
 **[5) Présentation de "MAVEN"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/PRESENTATION--DE-"MAVEN")**
 
-**[6) Guide d'utilisation "Codenvy"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/GUIDE-D'UTILISATION)**
+**[6) Réalisation](https://github.com/D2eveloppeur/Usinelogicielle/wiki/R%C3%A9alisation)**
 
 **[7) Ajouter une base de données sur "CODENVY"](https://github.com/D2eveloppeur/Usinelogicielle/wiki/AJOUTER-UNE-BASE--DE-DONNEES-SUR-CODENVY)**
