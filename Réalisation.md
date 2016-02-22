@@ -20,7 +20,6 @@ Il est aussi possible de partager la configuration de son environnement de déve
 La première étape consiste en la création d'un compte sur Codenvy. Lors de la première authentification, un tutoriel clair explique le fonctionnement. À travers une application Web JEE,  
 . On retrouve dès lors globalement les mêmes principes qu'Eclipse ou IntelliJ IDEA.
 
-Voici le projet proposé en tutoriel :
 
 
 
