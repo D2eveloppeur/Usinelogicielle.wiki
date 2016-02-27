@@ -53,7 +53,8 @@ Choisir  comme  import  Local project  puis la fenetre  suivante  apparait
 
 
 Ensuite  cliquer  sur import  pour  importer votre projet sous  codenvy ![](http://img4.hostingpics.net/pics/481336screen1.png)
-
+Choisir  comme  import  Local project  puis la fenetre  suivante  apparait 
+![](http://img4.hostingpics.net/pics/283866screen2.png)
 
 
 
