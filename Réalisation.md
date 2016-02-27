@@ -20,7 +20,39 @@ Il est aussi possible de partager la configuration de son environnement de déve
 La première étape consiste en la création d'un compte sur Codenvy. Lors de la première authentification, un tutoriel clair explique le fonctionnement. À travers une application Web JEE,  
 . On retrouve dès lors globalement les mêmes principes qu'Eclipse ou IntelliJ IDEA.
 
+Tutoriel  prise en main  de codenvy 
+ 
+Avant tout d'abord  il faut  creer un compte sur   codenvy   dans le site   suivant    https://codenvy.com/
+Pour  ouvrir un nouveau projet faut commencer par faire  un import   du dossier de projet  en file system sur  codenvy .   
 
+
+
+Choisir  comme  import  Local project  puis la fenetre  suivante  apparait 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ensuite  cliquer  sur import  pour  importer votre projet sous  codenvy ![](http://img4.hostingpics.net/pics/481336screen1.png)
 
 
 
