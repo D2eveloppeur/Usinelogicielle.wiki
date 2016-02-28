@@ -60,8 +60,10 @@ Choisir  comme  import  Local project  puis la fenetre  suivante  apparait
 
 Ensuite  cliquer  sur import  pour  importer votre projet sous  codenvy puis vous trouvez l'interface suivante 
 ![](http://img15.hostingpics.net/pics/260866screen6.png)
+
 Dans notre cas on a un projet Maven donc choisir "Openn as Maven project" car codenvy detecte certains type de projet par exemple Maven .
 ![](http://img15.hostingpics.net/pics/167133screen7.png) 
+
 
 
 
