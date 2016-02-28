@@ -74,7 +74,7 @@ Pour lancer l'execution de l'application faire un clique droit sur le projet  pu
 et voilà un lien pour accéder à l'application est généré en bas de  la fenetre du renner
  ![](http://img15.hostingpics.net/pics/839451screenlien.png) 
 
-cliquer sur le lien pour faire un demo de l'pplication
+cliquer sur le lien pour faire un demo de l'application
 
 ![](http://img15.hostingpics.net/pics/420433screen14.png)
 
