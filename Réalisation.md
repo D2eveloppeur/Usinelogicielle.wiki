@@ -66,7 +66,11 @@ Ensuite  cliquer  sur import  pour  importer votre projet sous  codenvy puis vou
 Dans notre cas on a un projet Maven donc choisir "Openn as Maven project" car codenvy detecte certains type de projet par exemple Maven .
 ![](http://img15.hostingpics.net/pics/167133screen7.png) 
 
-Puis voilà le projet importer avec la meme structure sur environnement locale  Eclipse dans notre cas  
+Puis voilà le projet importer avec la meme structure sur environnement locale  Eclipse dans notre cas
+
+# La différence des ressources codenvy et eclipse 
+La diffrence des fichiers ressources sous codenvy et eclipse fait que le projet impoter ne fonctionnera pas sans avoir changer l'enplacement des ressources.Sous eclipse les fichiers de configuration de Spring son detecter automatique une fois mis dans le package ou on fais appelle à ce fichier.Dans codenvy il faut le deplacer dans le dossier ressource du projet maven .Dans notre exmple deplacer les fichier "ApplicationContext.xml" dans le dossier resource du projet maven.  
+  
 
 
 
