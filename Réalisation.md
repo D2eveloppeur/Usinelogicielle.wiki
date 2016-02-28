@@ -75,7 +75,13 @@ La diffrence des fichiers ressources sous codenvy et eclipse fait que le projet 
 
 # Environnement d'exécution 
   
+Codenvy nous offre une liste d'environnement d'execution qui facilte au developpeur de bien pourvoir lancer l'exécution de leurs applications pour y accéder à gauche du fenetre de Codenvy on trouve les environnements 
 
+![](http://img15.hostingpics.net/pics/251014screentomca.png)
+
+Ensuite  selectionner une parmi les environnements  et faire un run sur l'icone vert 
+
+![](http://img15.hostingpics.net/pics/553766screen9.png) 
 
 
 
