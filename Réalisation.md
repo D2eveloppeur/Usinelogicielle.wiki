@@ -25,6 +25,7 @@ Tutoriel  prise en main  de codenvy
 Avant tout d'abord  il faut  creer un compte sur   codenvy   dans le site   suivant    https://codenvy.com/
 Pour  ouvrir un nouveau projet faut commencer par faire  un import   du dossier de projet  en file system sur  codenvy .   
 
+La Différence des ressources Codenvy et eclipse 
 
 
 Choisir  comme  import  Local project  puis la fenetre  suivante  apparait 
@@ -66,7 +67,6 @@ Dans notre cas on a un projet Maven donc choisir "Openn as Maven project" car co
 ![](http://img15.hostingpics.net/pics/167133screen7.png) 
 
 Puis voilà le projet importer avec la meme structure sur environnement locale  Eclipse dans notre cas  
-
 
 
 
