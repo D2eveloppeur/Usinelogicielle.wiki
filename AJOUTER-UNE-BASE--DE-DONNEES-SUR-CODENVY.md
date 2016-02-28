@@ -8,7 +8,7 @@ Puis choisissez "new Datasource Connection"  puis spécifier quels type de de do
 
 ![](http://img15.hostingpics.net/pics/698378screenbd2.png )
 
-Ensuite avez  le choix si vous diposez d'une base Amazon cloud ou google cloud vous pouvez les selectionnés sinon choisir "hostedDatabase" pour une  base de données hebergé à distance 
+Ensuite vous avez  le choix si vous diposez d'une base Amazon cloud ou google cloud vous pouvez les selectionnés sinon choisir "hostedDatabase" pour une  base de données hebergé à distance 
 
 ![](http://img15.hostingpics.net/pics/608591screnbd3.png )
 
