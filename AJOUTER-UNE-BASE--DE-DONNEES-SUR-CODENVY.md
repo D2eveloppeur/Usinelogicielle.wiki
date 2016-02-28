@@ -12,6 +12,6 @@ Ensuite vous avez  le choix si vous diposez d'une base Amazon cloud ou google cl
 
 ![](http://img15.hostingpics.net/pics/608591screnbd3.png )
 
-choisir le type de base de données à gauche dans notre cas mySQL  puis préciser le liens de la base puis son nom et faire un test d'accébilité avec "TestConnection" oui le boutton "TestConnection" devient vert c'est la base est accéssile si rouge la base est inaccéssible . 
+choisir le type de base de données à gauche dans notre cas MySQL  puis préciser le lien de la base puis son nom et faire un test d'accébilité avec "Test Connection" le boutton "TestConnection" devient vert c'est que la base est accéssible si rouge la base est inaccéssible . 
    
  
