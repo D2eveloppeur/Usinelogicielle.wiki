@@ -58,8 +58,8 @@ Cliquer  sur l'onglet import :100:
 Choisir  comme  import  Local project  puis la fenetre  suivante  apparait
 ![](http://img4.hostingpics.net/pics/151677screen4.png)
 Ensuite  cliquer  sur import  pour  importer votre projet sous  codenvy  
-
-
+puis vous trouvez l'interface suivante 
+![](http://img15.hostingpics.net/pics/260866screen6.png)
 
 
 
