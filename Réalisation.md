@@ -79,9 +79,25 @@ Codenvy nous offre une liste d'environnement d'execution qui facilte au developp
 
 ![](http://img15.hostingpics.net/pics/251014screentomca.png)
 
-Ensuite  selectionner une parmi les environnements  et faire un run sur l'icone vert 
+Ensuite  selectionner un parmi les environnements  et faire un run sur l'icone vert 
 
 ![](http://img15.hostingpics.net/pics/553766screen9.png) 
+
+puis aller en bas de la page dans le panneau runners pour démarrer  et arreter le serveur 
+![](http://img15.hostingpics.net/pics/185189screen10.png)
+
+Ensuite vous pouvez  demarrer ou arreter le serveur gace au deux icones vert pour demarrer ou rouge pour arreter
+![](http://img15.hostingpics.net/pics/172341scren11.png)
+
+Pour lancer l'execution de l'application faire un clique droit sur le projet  puis "run" 
+![](http://img15.hostingpics.net/pics/829461screen12.png)
+
+et voilà un lien pour accéder à l'application est généré en bas de  la fenetre du renner
+ ![](http://img15.hostingpics.net/pics/273832screen13.png) 
+
+ 
+
+
 
 
 
