@@ -4,7 +4,14 @@ et une deuxième qui est une base de  données en ligne accéssible par un URL c
 
 ![] (http://img15.hostingpics.net/pics/885536screenbd.png)
 
-Puis choisissez "newConnectionDatasource"  puis spécifier quels type de de données utilisées en cloud 
+Puis choisissez "new Datasource Connection"  puis spécifier quels type de de données utilisées en cloud 
 
 ![](http://img15.hostingpics.net/pics/698378screenbd2.png )
+
+Ensuite avez  le choix si vous diposez d'une base Amazon cloud ou google cloud vous pouvez les selectionnés sinon choisir "hostedDatabase" pour une  base de données hebergé à distance 
+
+![](http://img15.hostingpics.net/pics/608591screnbd3.png )
+
+choisir le type de base de données à gauche dans notre cas mySQL  puis préciser le liens de la base puis son nom et faire un test d'accébilité avec "TestConnection" oui le boutton "TestConnection" devient vert c'est la base est accéssile si rouge la base est inaccéssible . 
+   
  
